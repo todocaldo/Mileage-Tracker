@@ -1,0 +1,9 @@
+PASS exact thousandth-mile arithmetic, invalid odometer values, leap-date validation
+PASS valid backup and cross-midnight timestamps
+PASS backup rejects duplicate IDs, reversed mileage, unsafe image type, invalid dates/rates/version/timestamps
+OCR DejaVuSansMono: expected 32506.4, got 32506.4
+OCR DejaVuSans-Bold: expected 123456, got 123456
+OCR DejaVuSans: expected 98765.2, got 98765.2
+OCR seven-segment: expected 208419, got 208419
+OCR blank: expected null, got no match
+Synthetic OCR exact/rejection results: 5/5. Not real-dashboard accuracy.
